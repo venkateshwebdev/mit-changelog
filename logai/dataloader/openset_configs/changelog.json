@@ -1,0 +1,16 @@
+{
+  "log_type": "json",
+  "dimensions": {
+    "timestamp": ["_time"],
+    "attributes": [
+      "level",
+      "labels.eventType",
+      "labels.severity",
+      "labels.operation"
+    ],
+    "body": ["_msg"]
+  },
+  "infer_datetime": true,
+  "datetime_format": "%Y-%m-%dT%H:%M:%S.%fZ",
+  "reader_args": {}
+}

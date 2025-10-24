@@ -1,0 +1,22 @@
+.clustering-page {
+  padding: 0;
+}
+
+.config-card {
+  margin-bottom: 24px;
+}
+
+.chart-container {
+  margin-bottom: 24px;
+}
+
+.clusters-table {
+  margin-top: 24px;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}

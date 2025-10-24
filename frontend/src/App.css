@@ -1,0 +1,15 @@
+.app-container {
+  min-height: 100vh;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 50px;
+}
+
+.content-wrapper {
+  padding: 24px;
+  min-height: calc(100vh - 134px);
+}

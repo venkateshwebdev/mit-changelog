@@ -1,0 +1,35 @@
+.anomaly-detection-page {
+  padding: 0;
+}
+
+.config-card {
+  margin-bottom: 24px;
+}
+
+.chart-container {
+  margin-bottom: 24px;
+}
+
+.anomalies-table {
+  margin-top: 24px;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.high-severity-row {
+  background-color: #fff1f0 !important;
+}
+
+.medium-severity-row {
+  background-color: #fff7e6 !important;
+}
+
+.high-severity-row:hover,
+.medium-severity-row:hover {
+  background-color: #fafafa !important;
+}

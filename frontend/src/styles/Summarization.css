@@ -1,0 +1,38 @@
+.summarization-page {
+  padding: 0;
+}
+
+.config-card {
+  margin-bottom: 24px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+.page-description {
+  font-size: 14px;
+  color: #8c8c8c;
+}
+
+.chart-container {
+  margin-bottom: 24px;
+}
+
+.patterns-table {
+  margin-top: 24px;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
